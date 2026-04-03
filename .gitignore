@@ -1,0 +1,32 @@
+# --- Python & Machine Learning ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+bin/
+build/
+dist/
+*.egg-info/
+
+# --- Environment Variables & Secrets ---
+# Crucial for LinkedIn API keys or LLM tokens
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.direnv/
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Logs & Notebooks ---
+*.log
+.ipynb_checkpoints/
